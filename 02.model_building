@@ -1,0 +1,77 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "a01dcd1c-21fe-4480-aa9e-57cb713d2d17",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "import os\n",
+    "import numpy as np\n",
+    "import pandas as pd\n",
+    "import matplotlib.pyplot as plt\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "252359ad-e74d-44da-968f-c471b1014f8b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['.idea', '2 Diagram(original).drawio', '3D Objects - Shortcut.lnk', '8 Applied AI - Neural Networks.pdf', 'applied ai.txt', 'ares.txt', 'BitBrowser Global.lnk', 'Calendar.lnk', 'CODING_EXAM_SOCKET.ZIP.zip', 'computer.lnk', 'desktop.ini', 'Discord.lnk', 'Documents - Shortcut.lnk', 'FIFA 18.lnk', 'GitHub Desktop.lnk', 'Google Chrome.lnk', 'Google One.lnk', 'Grammarly.lnk', 'library', 'LPL - Visal wimukthi.pdf', 'matlabimage', 'New Text Document (2).txt', 'New Text Document (3).txt', 'New Text Document.txt', 'nimesh.zip', 'Opera Browser.lnk', 'Outlook (new).lnk', 'Perplexity.lnk', 'phone', 'Pinterest.lnk', 'Projct Propsal(CRIZCO).docx', 'Proton VPN.lnk', 'PUBG Mobile.lnk', 'Sentiment-Analysis-Project', 'Telegram.lnk', 'TurboVPN.lnk', 'uTorrent Web.lnk', 'VALORANT.url', 'Visual Studio Code.lnk', 'viva', 'Zoom Workplace.lnk', 'µTorrent.lnk', 'වෙස් මංගල්\\u200dයය']\n"
+     ]
+    },
+    {
+     "ename": "FileNotFoundError",
+     "evalue": "[WinError 3] The system cannot find the path specified: '../artifacts'",
+     "output_type": "error",
+     "traceback": [
+      "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+      "\u001b[31mFileNotFoundError\u001b[39m                         Traceback (most recent call last)",
+      "\u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[15]\u001b[39m\u001b[32m, line 3\u001b[39m\n\u001b[32m      1\u001b[39m \u001b[38;5;28;01mimport\u001b[39;00m\u001b[38;5;250m \u001b[39m\u001b[34;01mos\u001b[39;00m\n\u001b[32m      2\u001b[39m \u001b[38;5;28mprint\u001b[39m(os.listdir(\u001b[33m'\u001b[39m\u001b[33m..\u001b[39m\u001b[33m'\u001b[39m))\n\u001b[32m----> \u001b[39m\u001b[32m3\u001b[39m \u001b[38;5;28mprint\u001b[39m(\u001b[43mos\u001b[49m\u001b[43m.\u001b[49m\u001b[43mlistdir\u001b[49m\u001b[43m(\u001b[49m\u001b[33;43m'\u001b[39;49m\u001b[33;43m../artifacts\u001b[39;49m\u001b[33;43m'\u001b[39;49m\u001b[43m)\u001b[49m)\n",
+      "\u001b[31mFileNotFoundError\u001b[39m: [WinError 3] The system cannot find the path specified: '../artifacts'"
+     ]
+    }
+   ],
+   "source": [
+    "import os\n",
+    "print(os.listdir('..'))\n",
+    "print(os.listdir('../artifacts'))\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "809fe657-b13f-44a1-bce9-b0815fecb74c",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.0"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
